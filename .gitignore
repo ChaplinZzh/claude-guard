@@ -1,0 +1,15 @@
+.DS_Store
+*.app/
+*.bundle/
+baseline*
+*.log
+*.jsonl
+observe-*/
+__pycache__/
+*.zip
+*.env*
+*.sqlite*
+*.pem
+*.key
+.local/
+.stage.*/
